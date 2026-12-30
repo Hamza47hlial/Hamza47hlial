@@ -3,7 +3,7 @@
 
 <p>
   👨🏻‍🎓 Studying Embedded Systems at <a href="https://fsa-am.uiz.ac.ma/" target="_blank">FSA Ait Melloul</a>, Ibn Zohr University, Morocco.<br>
-  💭 Currently learning German, Python, and Assembly.
+  💭 On a journey into embedded systems, firmware, and hardware.
 </p>
 
 <h2>💻 Programming Languges</h2>
